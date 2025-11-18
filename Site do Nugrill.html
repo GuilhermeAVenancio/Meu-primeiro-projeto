@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nugrill - Hamburgers Artesanais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+                <img src="identidadevisual.jpg" width="260" height="150"> </div>
+            <ul class="nav-links">
+                <li><a href="#carrossel">Home</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>  
+
+    <!-- <section id="home" class="hero">
+        <img src="duasmaos.jpg" width="800" height="700">
+        <a href="#cardapio" class="btn">Ver Cardápio</a>
+    </section> -->
+
+    <!-- CARROSSEL DE PRODUTOS -->
+    <section id="carrossel">
+        <h2>Destaques do Cardápio</h2>
+        <div class="carousel-container">
+            <div class="carousel-wrapper">
+                <!-- Slide 1 -->
+                <div class="carousel-slide">
+                    <img src="nuprimelanche.jpg" alt="Nuprime">
+                    <div class="carousel-caption">
+                        <h3>NuPrime</h3>
+                        <p>Pão de parmesão crocante, 2 blends suculentos de 150g, queijo provolone + muçarela derretendo, bacon no ponto, ovo, catupiry cremoso, alho frito crocante e o toque final do nosso molho Nugrill Rosé.</p><p> É hambúrguer pra quem não tem medo de ser feliz! 🍔💥</p>
+                        <span class="price">A partir de R$ 49,00!</span>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="carousel-slide">
+                    <img src="barcacheddarnugrill.jpg" alt="Barca de Cheddar">
+                    <div class="carousel-caption">
+                        <h3>Barca de Cheddar</h3>
+                        <p>A Mini Barca Casal de Cheddar só prova que o combo perfeito existe: mini lanches, batata com cheddar e bacon, anéis de cebola e os molhinhos que são sucesso absoluto! 🤤🔥</p>
+                        <span class="price">A partir de R$ 100,00!</span>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <div class="carousel-slide">
+                    <img src="acaidonugrill.jpg" alt="acaidonugrill">
+                    <div class="carousel-caption">
+                        <h3>Acai do Nu!</h3>
+                        <p>🍓🥶 Açaí combina com qualquer momento! Sozinho ou acompanhado, com leite em pó ou granola, o importante é saborear cada colherada. Vem experimentar o melhor da região! 🍧😍</p>
+                        <span class="price">A partir de R$ 22,00!</span>
+                    </div>
+                </div>
+            </div>
+                       <!-- Botões de navegação -->
+            <button class="carousel-btn prev">❮</button>
+            <button class="carousel-btn next">❯</button>
+            
+            <!-- Indicadores -->
+            <div class="carousel-indicators">
+                <span class="indicator active"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio">
+        <h2>Algumas das nossas delicias</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Cheese Picanha</h3>
+                <p>Pão de alho bem recheado com 200g de Picanha De Verdade feita na brasa e muuuuito queijo muçarela derretido.</p>
+                <span class="price">R$ 49,00</span>
+            </div>
+            <div class="card">
+                <h3>Cheddar Especial</h3>
+                <p>Pão brioche liso, blend bovino de 150g, queijo cheddar, cheddar empanado e molho nugrill rosé.</p>
+                <span class="price">R$ 40,00</span>
+            </div>
+            <div class="card">
+                <h3>Pork</h3>
+                <p>Pão parmesão, blend suíno de 150g, queijo muçarela, bacon, couve crispy e molho barbecue.</p>
+                <span class="price">R$ 38,90</span>
+            </div>
+            <div class="card">
+                <h3>Nugrill</h3>
+                <p>Pão brioche liso, 2 blends bovinos de 150g, queijo provolone, queijo prato, 2x bacon, cheddar cremoso, cebola crispy e molho nugrill verde.</p>
+                <span class="price">R$ 49,00</span>
+            </div>
+            <div class="card">
+                <h3>Costela Premium</h3>
+                <p>Pão parmesão, blend bovino de 150g, queijo muçarela, Catupiry Original, costela defumada por 8 horas desfiada no barbecue e cebola crispy.</p>
+                <span class="price">R$ 49,00</span>
+            </div>
+            <div class="card">
+                <h3>Rei Mignon</h3>
+                <p>Pão baguete, 200g de filé mignon De Verdade assado na brasa, Catupiry Original, alho frito e rúcula.</p>
+                <span class="price">R$ 49,00</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre">
+        <h2>Sobre Nós</h2>
+        <div class="about-flex">
+            <div class="about-text">
+                <p>A história da <strong>NUGRILL</strong> é marcada por dedicação, crescimento e paixão pela gastronomia. Tudo começou quando sua fundadora, <strong>Paloma</strong>, ainda aos 16 anos, iniciou a produção de lanches artesanais em casa, apenas como um hobby voltado à família. O sucesso entre os familiares e amigos foi imediato, e logo veio o incentivo para transformar essa paixão em um negócio.</p>
+                <p>Durante a pandemia de Covid-19, com o aumento expressivo do delivery, surgiu a oportunidade de profissionalizar a produção e atender ao público de forma estruturada. As primeiras vendas foram realizadas diretamente da residência do fundador, e, à medida que a demanda crescia, novos equipamentos foram adquiridos para aprimorar a qualidade e a eficiência do trabalho.</p>
+                <p>Com o passar do tempo, o espaço doméstico já não atendia mais às necessidades do negócio. Foi então que surgiu a decisão de buscar um local próprio para expansão. Assim, no ano de 2021, foi inaugurada a primeira unidade da hamburgueria, localizada no bairro Eldorado — espaço que se tornou a base da operação até os dias atuais.</p>
+                <p>Desde sua fundação, a hamburgueria se destaca pelo compromisso com a excelência, pela utilização de ingredientes frescos e selecionados, e pelo cuidado em oferecer uma experiência gastronômica diferenciada. O propósito da marca é unir sabor, qualidade e atendimento de alto padrão, consolidando-se como uma referência no segmento de hambúrgueres artesanais.</p>
+            </div>
+            <img src="palomanugrill.jpg" width="700px" height="900px" alt="palomanugrill">
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <div class="grid contact-grid">
+            <a href="https://www.google.com/maps/place/Nugrill+Hamburgueria+Artesanal/@-20.789905,-49.4050459,17z/data=!3m1!4b1!4m6!3m5!1s0x94bdada147a40fcb:0xafd730c95938aba7!8m2!3d-20.78991!4d-49.402471!16s%2Fg%2F11nfy31f84?entry=ttu&g_ep=EgoyMDI1MTEwNC4xIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="card card-link">
+                <div class="icon">📍</div>
+                <h3>Endereço</h3>
+                <p>Avenida Monte Aprazível, 3319<br>Eldorado, São José do Rio Preto</p>
+                <span class="map-btn">Ver no Mapa →</span>
+            </a>
+            <a href="https://api.whatsapp.com/send?phone=5517996434766&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnuD2iOly89NUrKuwv70xLM2dhomzPdpvuVQBhJ7O4jvVdpg052JuhVRM0sy4_aem_DacXfvZWn2H9lpjwE2X98Q" 
+               target="_blank" class="card card-link">
+                <div class="icon">📞</div>
+                <h3>Telefone</h3>
+                <p>Fale Conosco</p>
+                <span class="map-btn">Peça pelo Whatsapp!</span>
+            </a>
+            <div class="card">
+                <div class="icon">⏰</div>
+                <h3>Horário</h3>
+                <p>Abrimos todos os dias, inclusive feriados! Das 18 às 00!</p>
+            </div>
+            <div class="card">
+                <div class="icon">📧</div>
+                <h3>E-mail</h3>
+                <p>contato@nugrill.com.br<br>pedidos@nugrill.com.br</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Nugrill - Todos os direitos reservados</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
