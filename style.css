@@ -48,15 +48,19 @@
         }
 
         .nav-links a {
-            color: #fff;
+            color: #ffffff;
             text-decoration: none;
             transition: color 0.3s ease;
             font-weight: 500;
         }
-
         .nav-links a:hover {
             color: #ff6600;
         }
+        .btn-header { background-color: #ff6600;
+            border-radius: 24px;
+            padding: 8px;
+      }
+        .btn-header:hover {color: #020202 !important;}
 
         /* SEÇÃO HERO */
         .hero {
@@ -280,7 +284,7 @@
         section {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 80px 2rem;
+            padding: 70px 2rem;
             position: relative;
         }
 
